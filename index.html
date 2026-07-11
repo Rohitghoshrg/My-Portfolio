@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rohit Ghosh — Creative Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">RG</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <header id="navbar">
+    <a href="#hero" class="nav-logo">RG<span class="accent">.</span></a>
+
+    <nav class="nav-links">
+      <a href="#about" class="nav-link">About<span class="nav-indicator"></span></a>
+      <a href="#experience" class="nav-link">Experience<span class="nav-indicator"></span></a>
+      <a href="#projects" class="nav-link">Projects<span class="nav-indicator"></span></a>
+      <a href="#writing" class="nav-link">Writing<span class="nav-indicator"></span></a>
+      <a href="#contact" class="nav-link">Contact<span class="nav-indicator"></span></a>
+    </nav>
+
+    <div class="nav-right">
+      <button id="theme-toggle" aria-label="Toggle theme">
+        <i class="ri-sun-line" id="theme-icon"></i>
+      </button>
+      <button class="menu-btn" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-close" id="mobile-close"><i class="ri-close-line"></i></button>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#writing" class="mobile-link">Writing</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+  <section id="hero">
+    <div class="hero-deco deco-circle-1"></div>
+    <div class="hero-deco deco-circle-2"></div>
+    <div class="hero-deco deco-line-1"></div>
+    <div class="hero-deco deco-dot-grid"></div>
+    <div class="hero-deco deco-icon-1"><i class="ri-code-s-slash-line"></i></div>
+    <div class="hero-deco deco-icon-2"><i class="ri-layout-masonry-line"></i></div>
+    <div class="hero-deco deco-icon-3"><i class="ri-camera-lens-line"></i></div>
+
+    <div class="hero-left" data-reveal>
+      <div class="hero-pre">
+        <span class="pre-line"></span>
+        <span class="pre-text">Portfolio 2026</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-row row-1">
+          <span class="title-pc-icon"><i class="ri-computer-line"></i></span>PORTFOLIO of
+        </span>
+        <span class="title-tag-wrap">
+          <span class="title-above-tag">Problem Solver</span>
+        </span>
+        <span class="title-row row-2">Rohit Ghosh<span class="title-dot accent">.</span></span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-static">I'm a&nbsp;</span>
+        <span class="role-typed" id="typed-text"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc">
+        CSE student at Southeast University, Dhaka — crafting responsive web experiences, 
+        exploring full-stack development, and turning code into creative solutions.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="ri-arrow-right-line"></i></a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3.67</span><span class="stat-label">CGPA</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Languages</span></div>
+      </div>
+    </div>
+    <div class="hero-right" data-reveal>
+      <div class="profile-wrapper">
+        <div class="yellow-square"></div>
+        <div class="geo-block geo-block-1"></div>
+        <div class="geo-block geo-block-2"></div>
+        <div class="geo-circle geo-c1"></div>
+        <div class="geo-circle geo-c2"></div>
+        <div class="geo-circle geo-c3"></div>
+        <div class="profile-img-wrap">
+          <img
+            src="photo.jpeg"
+            alt="Rohit Ghosh"
+            class="profile-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="profile-placeholder" style="display:none;">
+            <i class="ri-user-3-fill"></i>
+            <span>Rohit Ghosh</span>
+          </div>
+        </div>
+        <div class="profile-badge">
+          <i class="ri-verified-badge-fill accent"></i>
+          <span>Available for work</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <a href="#about" class="section-scroll-btn" aria-label="Scroll to About">
+      <span class="ssb-label">About</span>
+      <span class="ssb-icon"><i class="ri-arrow-down-line"></i></span>
+    </a>
+  </section>
+  <section id="about">
+    <div class="section-label">
+      <span class="label-num">01</span>
+      <span class="label-text">About</span>
+    </div>
+    <div class="about-grid">
+      <div class="about-heading" data-reveal>
+        <h2 class="section-title">CRAFTING<br/><em>DIGITAL</em><br/>EXPERIENCES</h2>
+        <!-- Fun fact strip -->
+        <div class="about-fun-strip" data-reveal>
+          <span class="about-fun-icon"><i class="ri-cup-line"></i></span>
+          <span>Fueled by tea &amp; curiosity</span>
+        </div>
+      </div>
+      <div class="about-content" data-reveal>
+        <p>I'm <strong>Rohit Ghosh</strong> — a passionate Computer Science & Engineering student at Southeast University, Dhaka. I specialize in web development, with hands-on experience in both front-end and back-end technologies.</p>
+        <p>My journey spans from building full-stack web apps to exploring AI and data systems. I believe in writing clean, purposeful code that solves real problems.</p>
+        <div class="skills-grid">
+          <div class="skill-tag">HTML / CSS</div>
+          <div class="skill-tag">JavaScript</div>
+          <div class="skill-tag">Java</div>
+          <div class="skill-tag">Python</div>
+          <div class="skill-tag">MySQL</div>
+          <div class="skill-tag">Git / GitHub</div>
+          <div class="skill-tag">Android Dev</div>
+          <div class="skill-tag">C / C++</div>
+        </div>
+        <blockquote class="about-quote" data-reveal>
+          <i class="ri-double-quotes-l"></i>
+          "Programming isn't about what you know; it's about what you can figure out." — Chris Pine </blockquote>
+      </div>
+    </div>
+    <a href="#experience" class="section-scroll-btn" aria-label="Scroll to Experience">
+      <span class="ssb-label">Experience</span>
+      <span class="ssb-icon"><i class="ri-arrow-down-line"></i></span>
+    </a>
+  </section>
+  <section id="experience">
+    <div class="section-label">
+      <span class="label-num">02</span>
+      <span class="label-text">Experience & Education</span>
+    </div>
+    <h2 class="section-title offset-title" data-reveal>THE<br/>JOURNEY</h2>
+
+    <div class="timeline-grid">
+      <div class="tl-card tl-card--left" data-reveal>
+        <div class="tl-card-inner">
+          <span class="tl-type">Education</span>
+          <h3>B.Sc. in CSE</h3>
+          <span class="tl-org">Southeast University, Dhaka</span>
+          <span class="tl-duration">2021 — Present</span>
+          <p>Pursuing Computer Science & Engineering with a CGPA of <strong>3.67/4.00</strong>. Focused on web development, algorithms, database systems, and AI.</p>
+        </div>
+        <div class="tl-connector"></div>
+      </div>
+      <div class="tl-card tl-card--right" data-reveal>
+        <div class="tl-connector"></div>
+        <div class="tl-card-inner">
+          <span class="tl-type">Research</span>
+          <h3>Data Research Project</h3>
+          <span class="tl-org">Southeast University</span>
+          <span class="tl-duration">2023</span>
+          <p>Collected and processed a post-COVID-19 vaccination symptom dataset. Performed EDA, cleaning, normalization, and visualization for health analytics.</p>
+        </div>
+      </div>
+      <div class="tl-card tl-card--left" data-reveal>
+        <div class="tl-card-inner">
+          <span class="tl-type">Education</span>
+          <h3>HSC — Science</h3>
+          <span class="tl-org">Willes Little Flower School & College</span>
+          <span class="tl-duration">GPA: 4.88</span>
+          <p>Completed Higher Secondary Certificate with distinction in Science stream.</p>
+        </div>
+        <div class="tl-connector"></div>
+      </div>
+      <div class="tl-card tl-card--right" data-reveal>
+        <div class="tl-connector"></div>
+        <div class="tl-card-inner">
+          <span class="tl-type">Education</span>
+          <h3>SSC — Science</h3>
+          <span class="tl-org">Eskaton Garden High School</span>
+          <span class="tl-duration">GPA: 5.00</span>
+          <p>Achieved perfect GPA of 5.00 in Secondary School Certificate — Science stream.</p>
+        </div>
+      </div>
+    </div>
+    <a href="#projects" class="section-scroll-btn" aria-label="Scroll to Projects">
+      <span class="ssb-label">Projects</span>
+      <span class="ssb-icon"><i class="ri-arrow-down-line"></i></span>
+    </a>
+  </section>
+  <section id="projects">
+    <div class="section-label">
+      <span class="label-num">03</span>
+      <span class="label-text">Projects</span>
+    </div>
+    <div class="projects-header" data-reveal>
+      <h2 class="section-title">SELECTED<br/>WORKS</h2>
+      <p>A collection of projects built with curiosity and code.</p>
+    </div>
+    <div class="projects-scroll-wrap">
+      <div class="projects-track" id="projects-track">
+        <article class="proj-card" data-project="0" data-reveal>
+          <div class="proj-thumb">
+            <div class="proj-thumb-bg" style="background: linear-gradient(135deg,#1a1a1a 0%,#2d2d2d 100%);">
+              <i class="ri-smartphone-line proj-icon"></i>
+            </div>
+            <div class="proj-overlay">
+              <button class="proj-btn-open">View Project <i class="ri-external-link-line"></i></button>
+            </div>
+          </div>
+          <div class="proj-info">
+            <span class="proj-num">01</span>
+            <h3>AgroBD</h3>
+            <p>Agriculture support mobile app for farmers with real-time data integration.</p>
+            <div class="proj-tags">
+              <span>Java</span><span>Android</span><span>Firebase</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/rohitghosh" target="_blank" rel="noopener" class="proj-link"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="proj-card" data-project="1" data-reveal>
+          <div class="proj-thumb">
+            <div class="proj-thumb-bg" style="background: linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);">
+              <i class="ri-database-2-line proj-icon"></i>
+            </div>
+            <div class="proj-overlay">
+              <button class="proj-btn-open">View Project <i class="ri-external-link-line"></i></button>
+            </div>
+          </div>
+          <div class="proj-info">
+            <span class="proj-num">02</span>
+            <h3>Library Management System</h3>
+            <p>Full relational database system for books, members, and transactions with CRUD.</p>
+            <div class="proj-tags">
+              <span>MySQL</span><span>PHP</span><span>DBMS</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/rohitghosh483" target="_blank" rel="noopener" class="proj-link"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="proj-card" data-project="2" data-reveal>
+          <div class="proj-thumb">
+            <div class="proj-thumb-bg" style="background: linear-gradient(135deg,#0f2027 0%,#203a43 50%,#2c5364 100%);">
+              <i class="ri-bar-chart-box-line proj-icon"></i>
+            </div>
+            <div class="proj-overlay">
+              <button class="proj-btn-open">View Project <i class="ri-external-link-line"></i></button>
+            </div>
+          </div>
+          <div class="proj-info">
+            <span class="proj-num">03</span>
+            <h3>COVID Symptom Dataset</h3>
+            <p>Research project analyzing post-vaccination symptoms via EDA and visualization.</p>
+            <div class="proj-tags">
+              <span>Python</span><span>Data Analysis</span><span>EDA</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/rohitghosh483" target="_blank" rel="noopener" class="proj-link"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="proj-card" data-project="3" data-reveal>
+          <div class="proj-thumb">
+            <div class="proj-thumb-bg" style="background: linear-gradient(135deg,#1a0533 0%,#30184f 100%);">
+              <i class="ri-global-line proj-icon"></i>
+            </div>
+            <div class="proj-overlay">
+              <button class="proj-btn-open">View Project <i class="ri-external-link-line"></i></button>
+            </div>
+          </div>
+          <div class="proj-info">
+            <span class="proj-num">04</span>
+            <h3>Personal Portfolio</h3>
+            <p>Responsive personal portfolio website with clean UI, smooth navigation, and modern design.</p>
+            <div class="proj-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/rohitghosh483" target="_blank" rel="noopener" class="proj-link"><i class="ri-github-fill"></i> GitHub</a>
+              <a href="#" class="proj-link"><i class="ri-eye-line"></i> Live</a>
+            </div>
+          </div>
+        </article>
+        <article class="proj-card" data-project="4" data-reveal>
+          <div class="proj-thumb">
+            <div class="proj-thumb-bg" style="background: linear-gradient(135deg,#1a2a1a 0%,#2a3d2a 100%);">
+              <i class="ri-gamepad-line proj-icon"></i>
+            </div>
+            <div class="proj-overlay">
+              <button class="proj-btn-open">View Project <i class="ri-external-link-line"></i></button>
+            </div>
+          </div>
+          <div class="proj-info">
+            <span class="proj-num">05</span>
+            <h3>Ping Pong Game</h3>
+            <p>Classic ping pong game built with Python — simple mechanics, clean rendering.</p>
+            <div class="proj-tags">
+              <span>Python</span><span>Game Dev</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/rohitghosh483" target="_blank" rel="noopener" class="proj-link"><i class="ri-github-fill"></i> GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+    <a href="#writing" class="section-scroll-btn" aria-label="Scroll to Writing">
+      <span class="ssb-label">Writing</span>
+      <span class="ssb-icon"><i class="ri-arrow-down-line"></i></span>
+    </a>
+  </section>
+  <div class="modal-overlay" id="proj-modal">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close"><i class="ri-close-line"></i></button>
+      <div class="modal-content" id="modal-body">
+      </div>
+    </div>
+  </div>
+  <section id="writing">
+    <div class="section-label">
+      <span class="label-num">04</span>
+      <span class="label-text">Writing</span>
+    </div>
+    <h2 class="section-title offset-title" data-reveal>NOTES &amp;<br/>THOUGHTS</h2>
+
+    <div class="writing-grid">
+      <article class="writing-card" data-reveal>
+        <div class="writing-meta">
+          <span class="writing-date">May 2025</span>
+          <span class="writing-cat">Web Dev</span>
+        </div>
+        <h3>Getting Started with Responsive Web Design</h3>
+        <p>A beginner's breakdown of flexbox, grid, and media queries that I wish I'd had when starting out.</p>
+        <button class="btn-read" data-article="0">Read More <i class="ri-arrow-right-up-line"></i></button>
+      </article>
+
+      <article class="writing-card writing-card--featured" data-reveal>
+        <div class="writing-meta">
+          <span class="writing-date">Mar 2025</span>
+          <span class="writing-cat">Android</span>
+        </div>
+        <h3>Building AgroBD: Lessons from My First Android App</h3>
+        <p>What I learned building a real-world Android app for farmers — Firebase, Java, and the UI challenges in between.</p>
+        <button class="btn-read" data-article="1">Read More <i class="ri-arrow-right-up-line"></i></button>
+      </article>
+
+      <article class="writing-card" data-reveal>
+        <div class="writing-meta">
+          <span class="writing-date">Jan 2025</span>
+          <span class="writing-cat">Data Science</span>
+        </div>
+        <h3>EDA on Post-COVID Vaccination Data</h3>
+        <p>How I approached exploratory data analysis on real health data — tools, techniques, and insights.</p>
+        <button class="btn-read" data-article="2">Read More <i class="ri-arrow-right-up-line"></i></button>
+      </article>
+      <article class="writing-card" data-reveal>
+        <div class="writing-meta">
+          <span class="writing-date">Nov 2024</span>
+          <span class="writing-cat">Career</span>
+        </div>
+        <h3>How I Kept a 3.67 CGPA While Building Projects</h3>
+        <p>Balancing academics and side projects isn't easy — here's my workflow and mindset that keeps both alive.</p>
+        <button class="btn-read" data-article="3">Read More <i class="ri-arrow-right-up-line"></i></button>
+      </article>
+    </div>
+    <a href="#contact" class="section-scroll-btn" aria-label="Scroll to Contact">
+      <span class="ssb-label">Contact</span>
+      <span class="ssb-icon"><i class="ri-arrow-down-line"></i></span>
+    </a>
+  </section>
+  <div class="modal-overlay" id="article-modal">
+    <div class="modal-box modal-box--wide">
+      <button class="modal-close" id="article-modal-close"><i class="ri-close-line"></i></button>
+      <div class="modal-content" id="article-modal-body"></div>
+    </div>
+  </div>
+  <section id="contact">
+    <div class="section-label">
+      <span class="label-num">05</span>
+      <span class="label-text">Contact</span>
+    </div>
+    <div class="contact-headline-wrap" data-reveal>
+      <div class="contact-tape contact-tape--1">Available for hire</div>
+      <h2 class="contact-big-title">LET'S<br/><em>CONNECT</em></h2>
+      <div class="contact-tape contact-tape--2">Open to collab</div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left" data-reveal>
+        <p class="contact-sub">Open for collaborations, projects, and conversations. Feel free to reach out any time.</p>
+        <div class="social-links">
+          <a href="https://github.com/rohitghosh483" target="_blank" rel="noopener" class="social-item">
+            <span class="social-icon"><i class="ri-github-fill"></i></span>
+            <span class="social-label">GitHub</span>
+            <i class="ri-arrow-right-up-line social-arrow"></i>
+          </a>
+          <a href="https://linkedin.com/in/rohitghosh483" target="_blank" rel="noopener" class="social-item">
+            <span class="social-icon"><i class="ri-linkedin-fill"></i></span>
+            <span class="social-label">LinkedIn</span>
+            <i class="ri-arrow-right-up-line social-arrow"></i>
+          </a>
+          <a href="https://instagram.com/rohitghosh483" target="_blank" rel="noopener" class="social-item">
+            <span class="social-icon"><i class="ri-instagram-line"></i></span>
+            <span class="social-label">Instagram</span>
+            <i class="ri-arrow-right-up-line social-arrow"></i>
+          </a>
+          <a href="https://wa.me/8801795214855" target="_blank" rel="noopener" class="social-item">
+            <span class="social-icon"><i class="ri-whatsapp-line"></i></span>
+            <span class="social-label">WhatsApp</span>
+            <i class="ri-arrow-right-up-line social-arrow"></i>
+          </a>
+        </div>
+
+        <div class="contact-email">
+          <span>Or drop me a mail at</span>
+          <a href="mailto:rohitrinkughosh@gmail.com" class="email-link">rohitrinkughosh@gmail.com <i class="ri-mail-line"></i></a>
+        </div>
+        <div class="contact-avail-card">
+          <span class="avail-dot"></span>
+          <div>
+            <strong>Currently available</strong>
+            <p>for freelance & internship roles</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right" data-reveal>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <input type="text" id="fname" name="name" placeholder=" " required autocomplete="off"/>
+            <label for="fname">Your Name</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="femail" name="email" placeholder=" " required autocomplete="off"/>
+            <label for="femail">Email Address</label>
+            <span class="form-line"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="fmsg" name="message" rows="4" placeholder=" " required></textarea>
+            <label for="fmsg">Your Message</label>
+            <span class="form-line"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>Send Message</span>
+            <i class="ri-send-plane-line"></i>
+          </button>
+          <p class="form-feedback" id="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">RG<span class="accent">.</span></div>
+      <p class="footer-copy">&copy; 2026 Rohit Ghosh — All rights reserved.</p>
+      <p class="footer-tagline">Designed with creativity and love.</p>
+    </div>
+  </footer>
+  <a href="https://wa.me/8801795214855" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">
+    <i class="ri-whatsapp-line"></i>
+    <span class="wa-pulse"></span>
+  </a>
+  <script src="script.js"></script>
+</body>
+</html>
