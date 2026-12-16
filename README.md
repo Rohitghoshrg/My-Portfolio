@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0033,50:3B1D8F,100:00C9FF&height=170&section=header&text=Rohit%20Ghosh%20%F0%9F%8C%A0&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Web%20Developer%20%26%20Digital%20Marketer%20%E2%80%94%20personal%20portfolio&descSize=17&descAlignY=72" alt="Rohit Ghosh 🌠"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=170&section=header&text=Rohit%20Ghosh%20%F0%9F%8C%A0&fontSize=46&fontColor=ffffff&animation=twinkling&desc=Web%20Developer%20%26%20Digital%20Marketer%20%E2%80%94%20personal%20portfolio&descSize=17&descAlignY=72" alt="Rohit Ghosh "/>
 </p>
 
 
@@ -38,12 +38,12 @@ cd My-Portfolio
 # open index.html in your browser
 ```
 
-## 🌠 Author
+##  Author
 **Rohit Ghosh** — [rohitrinkughosh@gmail.com](mailto:rohitrinkughosh@gmail.com)
 
 
 <p align="center">
-  <b>🌠 Built under a sky full of stars by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
+  <b>Built by <a href="https://github.com/Rohitghoshrg">Rohit Ghosh</a></b><br/>
   Web Developer &amp; Digital Marketer · CSE, Southeast University · Dhaka, Bangladesh 🇧🇩<br/>
   <a href="https://rohitghoshrg.github.io/My-Portfolio/">🌐 Portfolio</a> ·
   <a href="https://www.linkedin.com/in/rohitghoshbd/">💼 LinkedIn</a> ·
@@ -51,5 +51,5 @@ cd My-Portfolio
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:3B1D8F,100:0B0033&height=110&section=footer&animation=twinkling" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer&animation=twinkling" alt="footer"/>
 </p>
