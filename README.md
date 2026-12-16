@@ -19,7 +19,7 @@ My personal portfolio website — a digital home among the stars showcasing who 
 ## ☄️ Highlights
 | 🌟 Section | 💫 What you'll find |
 |---|---|
-| 🧑‍🚀 About | My story, education (CGPA 3.71) and goals |
+| 🧑‍🚀 About | My story, education and goals |
 | 🛠️ Skills | Web development, digital marketing, SEO & more |
 | 🚀 Projects | Real projects — e-commerce, automation, 3D graphics, research |
 | 🏆 Achievements | NSDA Level 3, BCS ICT Fest 2026 and more |
