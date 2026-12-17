@@ -287,7 +287,7 @@ Visualization was the most rewarding part. Using Matplotlib and Seaborn, I built
 Key takeaways: always check your data distributions before modeling, document your preprocessing choices, and never underestimate the power of a simple bar chart.`
   },
   {
-    title: 'How I Kept a 3.67 CGPA While Building Projects',
+    title: 'Balancing Studies While Building Projects',
     date: 'Nov 2024', cat: 'Career',
     body: `Balancing academics and side projects is a skill I've had to deliberately develop. Here's what works for me.
 
