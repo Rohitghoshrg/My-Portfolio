@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rohit Ghosh — Web Developer & Digital Marketer</title>
-<meta name="description" content="Portfolio of Rohit Ghosh — Web Developer, Digital Marketer and ML researcher from Dhaka, Bangladesh. Executive at Exito Agency, CSE final-year student at Southeast University.">
+<title>Rohit Ghosh — Frontend Web Developer & Digital Marketer in Bangladesh</title>
+<meta name="description" content="Portfolio of Rohit Ghosh — Frontend Web Developer, Digital Marketer, SEO specialist and ML researcher from Dhaka, Bangladesh. Executive at Exito Agency, CSE final-year student at Southeast University.">
 <link rel="icon" href="data:,">
 <script>(function(){var t="dark";try{if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches){t="light";}}catch(e){}var r=document.documentElement;r.setAttribute("data-theme",t);r.setAttribute("data-mode","auto");r.setAttribute("data-accent","prism");})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -813,6 +813,17 @@
   .thumb-bd{background:linear-gradient(135deg,#006a4e,#f42a41)}
   @media(max-width:860px){.sig-grid{grid-template-columns:1fr 1fr}.ach-grid{grid-template-columns:1fr}}
 </style>
+<style id="soft-smart-slow">
+:root{--cyan:#38bdf8;--violet:#a78bfa;--pink:#f9a8d4}
+body{background:linear-gradient(180deg,var(--bg),var(--bg-2))}
+.sig-card,.ach,.res-card,.proj,.svc-card{border-radius:24px}
+.mq-track{animation-duration:58s!important}
+h1 .grad,.wlc-name .wlc-outline{animation-duration:15s!important}
+.portrait{animation-duration:14s!important}.portrait::before{animation-duration:13s!important}.portrait-frame{animation-duration:18s!important}
+.p-chip.top,.p-chip.bottom{animation-duration:12s!important}.cube{animation-duration:34s!important}
+.reveal{transition-duration:1.05s!important}.ai-card::after{animation-duration:16s!important}.sbar-fill::after{animation-duration:5.5s!important}
+.dx-bg .pulse{animation-duration:7s!important}.dot,.ai-live::before{animation-duration:4s!important}
+</style>
 </head>
 <body>
 
@@ -854,7 +865,7 @@
   <div class="wrap wlc-in">
     <span class="wlc-eyebrow"><span class="dot"></span> Welcome to my portfolio</span>
     <h2 class="wlc-name">Rohit<span class="wlc-outline">Ghosh</span></h2>
-    <p class="wlc-role">Web Developer <i>·</i> Digital Marketer <i>·</i> ML Researcher</p>
+    <p class="wlc-role">Frontend Web Developer <i>·</i> Digital Marketer <i>·</i> ML Researcher</p>
     <p class="wlc-sub">I build websites, grow brands with SEO and influencer campaigns, and teach machines to read emotion in Bangla social media — from Mogbazar, Dhaka.</p>
     <div class="wlc-btns">
       <a class="btn btn-primary" href="#top">Enter portfolio
@@ -875,7 +886,7 @@
     <div class="hero-copy">
     <span class="hero-status"><span class="dot"></span> Open to new projects &amp; collaborations</span>
     <h1>Hi, I'm Rohit Ghosh.<br>I build for the <span class="grad">web</span> — and grow brands on it.</h1>
-    <div class="typed-line" aria-label="Web Developer, Digital Marketer, Influencer Campaign Executive, ML Researcher"><span id="typed">Web Developer</span><span class="caret"></span></div>
+    <div class="typed-line" aria-label="Frontend Web Developer, Digital Marketer, SEO Specialist, WhatsApp Automation Builder, ML Researcher"><span id="typed">Frontend Web Developer</span><span class="caret"></span></div>
     <p class="hero-sub">Final-year CSE student at <strong>Southeast University, Dhaka</strong>, working at <strong>Exito Agency</strong> on influencer campaigns — and researching how AI can understand emotion in Bangla social media.</p>
     <div class="hero-btns">
       <a class="btn btn-primary" href="#projects">View my work
@@ -908,14 +919,14 @@
       <div class="stat"><b>Final</b><span>Semester — B.Sc. CSE, SEU</span></div>
       <div class="stat"><b><span class="count" data-to="11">11</span></b><span>Public GitHub repositories</span></div>
       <div class="stat"><b><span class="count" data-to="5363" data-comma="1">5,363</span></b><span>Entries in my published dataset</span></div>
-      <div class="stat"><b><span class="count" data-to="4">4</span></b><span>Research papers in progress</span></div>
+      <div class="stat"><b><span class="count" data-to="5">5</span></b><span>Research papers & projects</span></div>
     </div>
   </div>
 </header>
 <section class="sig" aria-label="Signature services">
   <div class="wrap">
     <div class="sig-grid">
-      <div class="sig-card reveal"><span class="num">01</span><b>Web Development</b><span>Fast, responsive websites that look premium on every device.</span></div>
+      <div class="sig-card reveal"><span class="num">01</span><b>Frontend Web Development</b><span>Fast, responsive websites that look premium on every device.</span></div>
       <div class="sig-card reveal"><span class="num">02</span><b>SEO &amp; Digital Marketing</b><span>Search visibility and campaigns built to bring real customers.</span></div>
       <div class="sig-card reveal"><span class="num">03</span><b>Social Media Marketing</b><span>Content, creators and growth systems for Facebook, Instagram &amp; TikTok.</span></div>
       <div class="sig-card reveal"><span class="num">04</span><b>WhatsApp Automation</b><span>Smart follow-ups, auto-replies and daily client messaging systems.</span></div>
@@ -1469,23 +1480,28 @@
         <div class="res-stat"><b>0.543</b><span>XLM-RoBERTa validation F1</span></div>
         <div class="res-stat"><b>12</b><span>Universities covered in data</span></div>
       </div>
-      <p class="desc" style="margin-top:20px">Dataset: <em>Multimodal Social Media Usage, Behavioral Habits, and Bilingual (English–Bengali) Depression Detection Dataset</em> — <a href="https://doi.org/10.17632/vf269ngprc.1" target="_blank" rel="noopener">doi.org/10.17632/vf269ngprc.1</a></p>
+      <p class="desc" style="margin-top:20px">Published dataset: <em>Multimodal Social Media Usage, Behavioral Habits, and Bilingual (English–Bengali) Depression Detection Dataset</em> — Mendeley Data · DOI: 10.17632/vf269ngprc.1</p>
     </article>
     <div class="res-grid">
       <div class="res-card reveal">
         <span class="tag">ONGOING RESEARCH</span>
-        <h4>EchoMind-BD</h4>
-        <p>Continuing the Bangla mental-health NLP line — modelling how distress echoes through online conversations.</p>
+        <h4>EchoMind-BD: A Dataset of Online Behavior and Depression Patterns Among Bangladeshi Users</h4>
+        <p>Building a dataset of online behaviour and depression patterns among Bangladeshi users.</p>
       </div>
       <div class="res-card reveal">
         <span class="tag">ONGOING RESEARCH</span>
-        <h4>ML Framework for Textile SMEs</h4>
-        <p>A machine-learning framework to help Bangladesh's textile small and medium enterprises make data-driven decisions.</p>
+        <h4>A Conceptual and Simulation-Based Machine Learning Framework for Detecting Sustainability-Related Operational Anomalies in Bangladeshi Textile SMEs</h4>
+        <p>A conceptual and simulation-based framework for detecting sustainability-related operational anomalies in textile SMEs.</p>
       </div>
       <div class="res-card reveal">
         <span class="tag">ONGOING RESEARCH</span>
-        <h4>Multimodal AI for Anemia Detection</h4>
-        <p>Combining multiple data signals with AI to support earlier, cheaper anemia screening.</p>
+        <h4>Explainable Multimodal AI for Anemia Classification Using Peripheral Blood Smear Images and CBC Data</h4>
+        <p>Explainable multimodal AI combining blood-smear images and CBC data for anemia classification.</p>
+      </div>
+      <div class="res-card reveal">
+        <span class="tag">RESEARCH PAPER</span>
+        <h4>Explainable Multimodal AI for Diabetic Retinopathy Using Retinal Fundus Images and Clinical Data</h4>
+        <p>Explainable multimodal AI combining retinal fundus images with clinical data for diabetic retinopathy analysis.</p>
       </div>
     </div>
   </div>
@@ -1654,7 +1670,7 @@
   setProgress();
 
   /* Typing effect */
-  var roles = ["Web Developer","Digital Marketer","Influencer Campaign Executive","ML Researcher — Bangla NLP","CSE Student, Southeast University"];
+  var roles = ["Frontend Web Developer","Digital Marketer","SEO & Social Media Marketer","WhatsApp Automation Builder","ML Researcher — Bangla NLP"];
   var typedEl = document.getElementById("typed");
   if(!reduceMotion){
     var ri = 0, ci = roles[0].length, deleting = true;
